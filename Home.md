@@ -1,19 +1,19 @@
 # Welcome to the official Wiki of PreMiD
 
-- About
-  - Summary
-  - Features
-- Localization
-  - Contributing
-- Support
-  - Operating Systems
-  - Services
-- Installation
-  - Extension
+- [About](https://github.com/PreMiD/PreMiD/wiki/•-About)
+  - [Summary](https://github.com/PreMiD/PreMiD/wiki/•-About#summary)
+  - [Features](https://github.com/PreMiD/PreMiD/wiki/•-About#features)
+- [Localization](https://github.com/PreMiD/PreMiD/wiki/•-Localization)
+  - [Contributing](https://github.com/PreMiD/PreMiD/wiki/•-Localization#contributing)
+- [Support](https://github.com/PreMiD/PreMiD/wiki/•-Support)
+  - [Operating Systems](https://github.com/PreMiD/PreMiD/wiki/•-Support#operating-systems)
+  - [Services](https://github.com/PreMiD/PreMiD/wiki/•-Support#services)
+- [Installation](https://github.com/PreMiD/PreMiD/wiki/•-Installation)
+  - [Extension](https://github.com/PreMiD/PreMiD/wiki/•-Installation#extension)
     - Chrome
     - Firefox
     - Opera
-  - Application
+  - [Application](https://github.com/PreMiD/PreMiD/wiki/•-Installation#application)
     - Mac OS
     - Windows
     - Linux
