@@ -1,0 +1,1 @@
+Our application has a lot of languages included and we are happy to see a new translators in our little project.
