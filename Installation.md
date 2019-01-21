@@ -4,7 +4,7 @@ Installation of extension is the easiest part! So, just click on the your browse
 
 <details>
    <summary><b><u>Installing the extension for Chrome/Vivaldi</u></b></summary>
-   <h2>Chrome Extension Installation</h2>
+   <h3>Chrome Extension Installation</h3>
    <li>Click on <a href="https://chrome.google.com/webstore/detail/premid/agjnjboanicjcpenljmaaigopkgdnihi"  target="_blank">here</a> and click on "Add to Chrome" button.</li><br>
    <div align="center"><img width="85%" height="85%" src="https://blobscdn.gitbook.com/v0/b/gitbook-28427.appspot.com/o/assets%2F-LNLskVYm4jVphMDYttP%2F-LWlMkXobkPK4QsDAG3b%2F-LWlUAyCtjMM1pRyNNop%2Fchrome_2019-01-21_20-36-43.png?alt=media&token=e0c536c6-70f0-498e-9fec-e8d61a201df4" alt="Click on 'Add to Chrome'" /></div><br>
 </details>
@@ -28,7 +28,7 @@ Installation of extension is the easiest part! So, just click on the your browse
 </details>
 <details>
 <summary><b><u>Installing the extension for Opera</u></b></summary>
-  <h1>Opera Extension Installation</h1>
+  <h3>Opera Extension Installation</h3>
   <ol>
     <li>Install the extension called "<a href="https://addons.opera.com/en/extensions/details/install-chrome-extensions/">Install Chrome Extensions</a>"
     </li>
@@ -41,7 +41,7 @@ Installation of extension is the easiest part! So, just click on the your browse
 
 <details>
   <summary><b><u>Mac OS</u></b></summary>
-  <h2>Installation on Mac OS</h2>
+  <h3>Installation on Mac OS</h3>
   <ol>
     <li>Download the latest version of the <a href="https://github.com/Timeraa/YT-Presence/releases/latest">application</a>
     </li>
@@ -56,7 +56,7 @@ Installation of extension is the easiest part! So, just click on the your browse
 
 <details>
   <summary><b><u>Windows</u></b></summary>
-  <h2>Installation on Windows</h2>
+  <h3>Installation on Windows</h3>
   <li>Make sure you've installed the <a href="#extension">extension</a>!
   <li>Go to the download page by clicking <a href="https://premid.app/downloads" target="_blank">here</a> and download the correct build for your operating system with the download button in the page.</li><br>
    <div align="center"><img width="85%" height="85%" src="https://blobscdn.gitbook.com/v0/b/gitbook-28427.appspot.com/o/assets%2F-LNLskVYm4jVphMDYttP%2F-LWldXXhi_eNfENg0JCa%2F-LWldcn2KCRonnJxLOdB%2Fvivaldi_2019-01-21_21-21-52.png?alt=media&token=82a4945b-3d1c-4cfd-bb96-7724bb8d2131" alt="Download page" /></div><br>
@@ -69,7 +69,7 @@ Installation of extension is the easiest part! So, just click on the your browse
 
 <details>
   <summary><b><u>Linux</u></b></summary>
-  <h2>Installation on Linux</h2>
+  <h3>Installation on Linux</h3>
   <p>If you want to talk about the GNU/Linux support: https://github.com/Timeraa/PreMiD/issues/21</p>
   <ol>
     <li>Clone the repository: <code>git clone https://github.com/Timeraa/PreMiD.git</code></li>
