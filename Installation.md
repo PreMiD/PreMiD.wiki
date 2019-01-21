@@ -10,48 +10,47 @@ Installation of extension is the easiest part! So, just click on the your browse
 </details>
 <details>
   <summary><b><u>Installing the extension for Firefox</u></b></summary>
-  <h1>Firefox Extension Installation</h1>
-  <ol>
-    <b>Firefox removed our Extension from the addon store.<br>
-      We're currently trying upload it to our own servers and could revive it from the dead.<br>
-      Until then, we have to stay positive and you have to download our addon manually <u>or just use another browser!</u></b>
-    <li>Switch to the <a href="https://github.com/PreMiD/PreMiD/releases">releases tab</a></li>
+  <h3>Firefox Extension Installation</h3>
+Firefox removed our Extension from the addon store. We're currently trying upload it to our own servers and could revive it from the dead. Until then, we have to stay positive and you have to download our addon manually <u>or just use another browser!</u><br><br>
+  <ul>
+    <li>Switch to the <a href="https://github.com/PreMiD/PreMiD/releases">releases tab</a>.</li>
     </li>
-    <li>Download <a href="https://github.com/PreMiD/PreMiD/releases">premid-1.3.1.2-fx.xpi</a></li>
-    <li>Got to <a href="about:addons">about:addons</a></li>
-    <li>Click on the little gear symbol on the upper right hand side</li>
-    <li>Choose <b>"Install add-on from file"</b></li>
-    <li>Select the file you downloaded recently</li>
-    <li>Accept the installation by clicking on <b>"Add"</b></li>
-    <li>Install the <a href="#application">application</a></li>
-  </ol>
+    <li>Download <a href="https://github.com/PreMiD/PreMiD/releases">premid-1.3.1.2-fx.xpi</a>.</li>
+    <li>Got to <code>about:addons</code>.</li>
+    <li>Click on the little gear symbol on the upper right hand side.</li>
+    <li>Choose <b>"Install add-on from file"</b>.</li>
+    <li>Select the file you downloaded recently.</li>
+    <li>Accept the installation by clicking on <b>"Add"</b>.</li>
+    <li>Install the <a href="#application">application</a>.</li>
+  </ul>
 </details>
 <details>
 <summary><b><u>Installing the extension for Opera</u></b></summary>
   <h3>Opera Extension Installation</h3>
-  <ol>
-    <li>Install the extension called "<a href="https://addons.opera.com/en/extensions/details/install-chrome-extensions/">Install Chrome Extensions</a>"
+  <ul>
+    <li>Install the extension called "<a href="https://addons.opera.com/en/extensions/details/install-chrome-extensions/">Install Chrome Extensions</a>".
     </li>
-    <li>Now install the <a href="https://chrome.google.com/webstore/detail/premid/agjnjboanicjcpenljmaaigopkgdnihi">PreMiD extension</a></li>
-    <li>Install the <a href="#application">application</a></li>
-  </ol>
+    <li>Now install the <a href="https://chrome.google.com/webstore/detail/premid/agjnjboanicjcpenljmaaigopkgdnihi">PreMiD extension</a>.</li>
+    <li>Install the <a href="#application">application</a>.</li>
+  </ul>
 </details>
 
 ## Application
 
+Installing the application is very important since the extensions can not do anything by itself and need this application to activate rich presence on your profile! So, just follow these steps and install it.
+
 <details>
   <summary><b><u>Mac OS</u></b></summary>
   <h3>Installation on Mac OS</h3>
-  <ol>
-    <li>Download the latest version of the <a href="https://github.com/Timeraa/YT-Presence/releases/latest">application</a>
-    </li>
-    <li>Open the downloaded <b>.dmg</b> file</li>
-    <li>Drag <b>PreMiD</b> Into your <b>Applications</b> Folder</li>
-    <li>Open your Launchpad or press F4</li>
-    <li>Open <b>PreMiD</b></li>
-    <li>Press <b>"Allow"</b> if a window pops up</li>
-    <li>Install <a href="#extension">extension</a> if not already</li>
-  </ol>
+  <ul>
+    <li>Download the latest version of the <a href="https://github.com/Timeraa/YT-Presence/releases/latest">application</a>.</li>
+    <li>Open the downloaded <b>.dmg</b> file.</li>
+    <li>Drag <b>PreMiD</b> Into your <b>Applications</b> Folder.</li>
+    <li>Open your Launchpad or press F4.</li>
+    <li>Open <b>PreMiD</b>.</li>
+    <li>Press <b>"Allow"</b> if a window pops up.</li>
+    <li>Install <a href="#extension">extension</a> if not already.</li>
+  </ul>
 </details>
 
 <details>
@@ -70,11 +69,11 @@ Installation of extension is the easiest part! So, just click on the your browse
 <details>
   <summary><b><u>Linux</u></b></summary>
   <h3>Installation on Linux</h3>
-  <p>If you want to talk about the GNU/Linux support: https://github.com/Timeraa/PreMiD/issues/21</p>
-  <ol>
-    <li>Clone the repository: <code>git clone https://github.com/Timeraa/PreMiD.git</code></li>
-    <li>Change the working directory: <code>cd PreMiD/src</code></li>
-    <li>Install dependencies and the application itself: <code>npm install</code></li>
-    <li>Now you can start the application: <code>npm start</code></li>
-  </ol>
+  <p>If you want to talk about the GNU/Linux support visit: <a href="https://github.com/Timeraa/PreMiD/issues/21">https://github.com/Timeraa/PreMiD/issues/21</a>.</p>
+  <ul>
+    <li>Clone the repository: <code>git clone https://github.com/Timeraa/PreMiD.git</code>.</li>
+    <li>Change the working directory: <code>cd PreMiD/src</code>.</li>
+    <li>Install dependencies and the application itself: <code>npm install</code>.</li>
+    <li>Now you can start the application: <code>npm start</code>.</li>
+  </ul>
 </details>
