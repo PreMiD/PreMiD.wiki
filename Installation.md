@@ -3,8 +3,8 @@
 Installation of extension is the easiest part! So, just click on the your browser's name and follow the introductions.
 
 <details>
-  <summary><b><u>Installing the extension for Chrome</u></b></summary>
-  <h1>Chrome Extension Installation</h1>
+  <summary><b><u>Installing the extension for Chrome/Vivaldi</u></b></summary>
+  <h2>Chrome Extension Installation</h2>
   <ol>
     <li>Click <a href="https://chrome.google.com/webstore/detail/premid/agjnjboanicjcpenljmaaigopkgdnihi">this</a> link</li>
     </li>
