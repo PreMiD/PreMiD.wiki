@@ -18,7 +18,7 @@ Once you installed both extension and the app, they are always contacting with e
 
 So, this is what you listen on YouTube:
 
-<div align="center>
+<div align="center">
    <img src="https://blobscdn.gitbook.com/v0/b/gitbook-28427.appspot.com/o/assets%2F-LNLskVYm4jVphMDYttP%2F-LWlMkXobkPK4QsDAG3b%2F-LWlO38gcP_y49wQLuAq%2Fvivaldi_2019-01-21_20-08-31.png?alt=media&token=1df046fd-ec78-4ca9-ac79-144e9bbf5317" alt="YouTube" />
 </div>
 
@@ -26,7 +26,6 @@ And this is what happens when PreMiD is running and able to get information from
 
 <div align="center">
    <img src="https://blobscdn.gitbook.com/v0/b/gitbook-28427.appspot.com/o/assets%2F-LNLskVYm4jVphMDYttP%2F-LWlZ1GC_CmYMIHFnMjj%2F-LWlZIgr06iTLkEDl99H%2FDiscord_2019-01-21_20-59-16.png?alt=media&token=2e19f03c-c863-4c0b-9177-9c609cf4b88d" alt="YouTube" />
-   <img src="https://the-person-under-this-message.is-inside.me/0XwbnrgD.png" alt="Playing YouTube" />
 </div>
 
 ## Features
