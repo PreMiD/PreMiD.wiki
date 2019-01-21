@@ -22,6 +22,7 @@ So, this is what you listen on YouTube:
    <img src="https://blobscdn.gitbook.com/v0/b/gitbook-28427.appspot.com/o/assets%2F-LNLskVYm4jVphMDYttP%2F-LWlMkXobkPK4QsDAG3b%2F-LWlO38gcP_y49wQLuAq%2Fvivaldi_2019-01-21_20-08-31.png?alt=media&token=1df046fd-ec78-4ca9-ac79-144e9bbf5317" alt="YouTube" />
 </div>
 
+
 And this is what happens when PreMiD is running and able to get information from your browser:
 
 <div align="center">
