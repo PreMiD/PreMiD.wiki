@@ -1,7 +1,9 @@
 ## Extension
 
+Installation of extension is the easiest part! So, just click on the your browser's name and follow the introductions.
+
 <details>
-  <summary><b><u>Installing the Chrome extension</u></b> (Click to expand)</summary>
+  <summary><b><u>Installing the extension for Chrome</u></b></summary>
   <h1>Chrome Extension Installation</h1>
   <ol>
     <li>Click <a href="https://chrome.google.com/webstore/detail/premid/agjnjboanicjcpenljmaaigopkgdnihi">this</a> link</li>
@@ -11,7 +13,7 @@
   </ol>
 </details>
 <details>
-  <summary><b><u>Installing the Firefox extension</u></b> (Click to expand)</summary>
+  <summary><b><u>Installing the extension for Firefox</u></b></summary>
   <h1>Firefox Extension Installation</h1>
   <ol>
     <b>Firefox removed our Extension from the addon store.<br>
@@ -29,7 +31,7 @@
   </ol>
 </details>
 <details>
-<summary><b><u>Installing the Opera extension</u></b> (Click to expand)</summary>
+<summary><b><u>Installing the extension for Opera</u></b></summary>
   <h1>Opera Extension Installation</h1>
   <ol>
     <li>Install the extension called "<a href="https://addons.opera.com/en/extensions/details/install-chrome-extensions/">Install Chrome Extensions</a>"
