@@ -3,14 +3,17 @@
 Installation of extension is the easiest part! So, just click on the your browser's name and follow the introductions.
 
 <details>
-  <summary><b><u>Installing the extension for Chrome/Vivaldi</u></b></summary>
-  <h2>Chrome Extension Installation</h2>
-  <ol>
-    <li>Click <a href="https://chrome.google.com/webstore/detail/premid/agjnjboanicjcpenljmaaigopkgdnihi">this</a> link</li>
-    </li>
-    <li>Click "Add to Chrome"</li>
-    <li>Install the <a href="#application">application</a></li>
-  </ol>
+   <summary><b><u>Installing the extension for Chrome/Vivaldi</u></b></summary>
+   <h2>Chrome Extension Installation</h2>
+   <li>Click on <a href="https://chrome.google.com/webstore/detail/premid/agjnjboanicjcpenljmaaigopkgdnihi"  target="_blank">here</a> and click on "Add to Chrome" button.</li><br>
+   <div align="center"><img width="85%" height="85%" src="https://blobscdn.gitbook.com/v0/b/gitbook-28427.appspot.com/o/assets%2F-LNLskVYm4jVphMDYttP%2F-LWlMkXobkPK4QsDAG3b%2F-LWlUAyCtjMM1pRyNNop%2Fchrome_2019-01-21_20-36-43.png?alt=media&token=e0c536c6-70f0-498e-9fec-e8d61a201df4" alt="Click on 'Add to Chrome'" /></div><br>
+   <li>Go to the download page by clicking <a href="https://premid.app/downloads" target="_blank">here</a> and download the correct build for your operating system with the download button in the page.</li><br>
+   <div align="center"><img width="85%" height="85%" src="https://blobscdn.gitbook.com/v0/b/gitbook-28427.appspot.com/o/assets%2F-LNLskVYm4jVphMDYttP%2F-LWldXXhi_eNfENg0JCa%2F-LWldcn2KCRonnJxLOdB%2Fvivaldi_2019-01-21_21-21-52.png?alt=media&token=82a4945b-3d1c-4cfd-bb96-7724bb8d2131" alt="Download page" /></div><br>
+   <li>When it finishes downloading, open the file. Windows SmartScreen will probably going to warn you about "not to run this" but it's okay, we are sure this is not a virus. Just click on "More info" and select the <i>new</i> "Run Anyway" button at the bottom.</li><br>
+   <div align="center"><img width="85%" height="85%" src="https://blobscdn.gitbook.com/v0/b/gitbook-28427.appspot.com/o/assets%2F-LNLskVYm4jVphMDYttP%2F-LWlMkXobkPK4QsDAG3b%2F-LWlWmQyvOnR18pBFVNq%2F2019-01-21_20-48-14.png?alt=media&token=41315932-8739-4e9f-985d-f3dc0f8868ca" alt="SmartScreen warning" title="It's not going to be 'sol.exe' for you, this is just an example image." /></div><br>
+   <li>The app will automatically install itself, you just have to wait until you it's finished. When it's done, it'll be started automatically, you don't have to do anything.</li>
+   <div align="center"><img src="https://the-person-under-this-message.is-inside.me/NhHj53Id.png" alt="SmartScreen warning" title="It's not going to be 'sol.exe' for you, this is just an example image." /></div><br>
+   <li>Finally, if you've installed everything correct, you can start using PreMiD, just visit YouTube or other services and start watching/listening something!</li>
 </details>
 <details>
   <summary><b><u>Installing the extension for Firefox</u></b></summary>
