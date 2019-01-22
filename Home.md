@@ -1,7 +1,7 @@
 # Welcome to the official Wiki of PreMiD
 
 - [About](https://github.com/PreMiD/PreMiD/wiki/About)
-  - [Summary](https://github.com/PreMiD/PreMiD/wiki/About#summary)
+  - [Summary](https://github.com/PreMiD/PreMiD/wiki/About#summary-of-premidwhat-is-premid)
   - [Features](https://github.com/PreMiD/PreMiD/wiki/About#features)
 - [Localization](https://github.com/PreMiD/PreMiD/wiki/Localization)
   - [Contributing](https://github.com/PreMiD/PreMiD/wiki/Localization#contributing)
