@@ -6,7 +6,7 @@ RPC, which means Rich Presence is one of the coolest features of Discord at this
    <img src="https://blobscdn.gitbook.com/v0/b/gitbook-28427.appspot.com/o/assets%2F-LNLskVYm4jVphMDYttP%2F-LWlMkXobkPK4QsDAG3b%2F-LWlOKKxblAybMYvL45t%2FDiscord_2019-01-21_20-11-14.png?alt=media&token=ee3675a4-806f-4bc5-a6af-8ef562b4c048" alt="An example image of Spotify RPC" />
 </div>
 
-### Summary of PreMiD/What is PreMiD?
+### What is PreMiD?
 
 **PreMiD** is a simple, configurable utility that allows you to show what you're watching/listening in your Discord **now playing** status. It supports [many different platforms](https://github.com/PreMiD/PreMiD/wiki/Support#services), and will support multiple users watching the same content simultaneously in an upcoming update. You can also get more information about RPCs and how they work, just scroll a little down.
 
