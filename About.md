@@ -1,4 +1,4 @@
-### What is RPC and how do they work?
+### What is RPC and how does it work?
 
 RPC, which means Rich Presence is one of the coolest features of Discord at this moment and it is basically changes the look and style of your "now playing" area on your Discord profile. Discord's RPC supported games (such as osu!, Unturned etc.) are broadcasting your in-game status to your Discord profile in a really cool way. You know all that right? Yes, so they basically create or use their app to send your game status to Discord which renders the information as a Rich Presence on your profile. Finally, they become the way in the picture below.
 
