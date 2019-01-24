@@ -10,5 +10,6 @@
   - [Application](https://github.com/PreMiD/PreMiD/wiki/Installation#application)
 - [Support](https://github.com/PreMiD/PreMiD/wiki/Support)
   - [Operating Systems](https://github.com/PreMiD/PreMiD/wiki/Support#operating-systems)
+  - [Additional Browsers](https://github.com/PreMiD/PreMiD/wiki/Support#additional-browsers)
   - [Services](https://github.com/PreMiD/PreMiD/wiki/Support#services)
 - [Contributing](https://github.com/PreMiD/PreMiD/wiki/Contributing)
