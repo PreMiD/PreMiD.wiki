@@ -1,10 +1,18 @@
 ### **Operating Systems**
 
-| Operating System | Application | Chrome | Firefox | Opera | Vivaldi |
-| :--------------- | :---------: | :----: | :-----: | :---: | :---: |
-| Windows          |      ✓      |   ✓    |  Beta   |   ✓   |   ✓   |
-| Linux            | Self-build  |   ✓    |  Beta   |   ✓   |   ✓   |
-| Mac OS           |      ✓      |   ✓    |  Beta   |   ✓   |   ✓   |
+| Operating System | Application | Chrome | Firefox |
+| :--------------- | :---------: | :----: | :-----: |
+| Windows          |      ✓      |   ✓    |  Beta   |
+| Linux            | Self-build  |   ✓    |  Beta   |
+| Mac OS           |      ✓      |   ✓    |  Beta   |
+
+#### **Additional Browsers**
+
+| Operating System | Opera | Vivaldi |
+| :--------------- | :---: | :---: |
+| Windows          |   ✓   |   ✓   |
+| Linux            |   ✓   |   ✓   |
+| Mac OS           |   ✓   |   ✓   |
 
 ### **Services**
 
