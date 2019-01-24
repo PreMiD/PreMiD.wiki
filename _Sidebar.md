@@ -1,5 +1,3 @@
-# Welcome to the official Wiki of PreMiD
-
 - [About](https://github.com/PreMiD/PreMiD/wiki/About)
   - [What is RPC and how does it work?](https://github.com/PreMiD/PreMiD/wiki/About#what-is-rpc-and-how-does-it-work)
   - [What is PreMiD?](https://github.com/PreMiD/PreMiD/wiki/About#what-is-premid)
