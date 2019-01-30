@@ -19,6 +19,7 @@ You are well known with Photoshop or similar programs? Maybe you are talent we a
 ## Contribute as a contributor
 Now it's your chance to be a part of [PreMiD](https://premid.app/)! You can add your own presences or even code other things.<br>
 Just code something and open a pull request on [GitHub](https://github.com/PreMiD/PreMiD).
+Click [here](https://github.com/PreMiD/PreMiD/blob/stable/CONTRIBUTING.md) to see our contributing guidelines.
 
 ## Contribute as a moderator
 The applications are currently closed but we'll search for more if we get more users.<br>
