@@ -1,3 +1,5 @@
+<b><font size="4">YOU HAVE TO INSTALL BOTH THE EXTENSION AND THE APPLICATION</font></b>
+
 ## Extension
 
 Installation of extension is the easiest part! So, just click on the your browser's name and follow the introductions.
