@@ -44,6 +44,11 @@ Tutorials for installation can be found [here](https://github.com/PreMiD/PreMiD/
 Ping a staff member on our [Discord server](https://discord.gg/WvfVZ8T) if none of these steps helped.<br>
 Or visit the wiki for more detailed steps: https://github.com/PreMiD/PreMiD/wiki
 
+# Application Installation Troubleshooting
+- restart your computer
+- reinstall the application
+- delete files in `/%appdata%/Roaming/PreMiD/` and /%appdata%/Local/premid/
+
 # I want to help :3
 Look over there > [Contributing](https://github.com/PreMiD/PreMiD/wiki/Contributing)
 
