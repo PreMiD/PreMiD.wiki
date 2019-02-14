@@ -5,6 +5,9 @@ You can also try different steps. You don't have to try these in the order we pu
 
 # Discord won't show the presence
 
+## Be sure Discord is running NOT as administrator
+Really important. Discord RPC won't work if you run Discord as an administrator.
+
 ## Make sure you've installed the latest version of PreMiD
 You can check that by right-clicking on <b>'Check for updates'</b> the PreMiD icon in your taskbar.<br>
 Otherwise the app will let you know when a new update is available.<br>
