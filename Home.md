@@ -16,6 +16,6 @@
 - [Troubleshooting](https://github.com/PreMiD/PreMiD/wiki/Troubleshooting)
   - [First of all](https://github.com/PreMiD/PreMiD/wiki/Troubleshooting#first-of-all)
   - [Discord won't show the presence](https://github.com/PreMiD/PreMiD/wiki/Troubleshooting#discord-wont-show-the-presence)
-  - [Application Installation Troubleshooting](https://github.com/PreMiD/PreMiD/wiki/Troubleshooting#application-installation-troubleshooting)
+  - [Manual Removal](https://github.com/PreMiD/PreMiD/wiki/Troubleshooting#manual-removal)
   - [I want to help :3](https://github.com/PreMiD/PreMiD/wiki/Troubleshooting#i-want-to-help-3)
   - [I have a question](https://github.com/PreMiD/PreMiD/wiki/Troubleshooting#i-have-a-question)
