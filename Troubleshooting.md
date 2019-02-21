@@ -32,7 +32,7 @@ If yes, try to enable your addons step-by-step and tell us which addon broke Pre
 ## Restart PreMiD (App)
 ![Quit](https://github.com/PreMiD/PreMiD/blob/master/wiki/assets/Quit.png)
 
-You  have to restart PreMiD afterthought.
+You have to restart PreMiD afterthought.
 
 ## Reload/restart Discord
 Press <b>Strg+R</b> or <b>CMD+R</b> on you keyboard or restart Discord manually.
@@ -44,13 +44,22 @@ Press <b>Strg+R</b> or <b>CMD+R</b> on you keyboard or restart Discord manually.
 Sometimes there's something wrong with the files...
 Tutorials for installation can be found [here](https://github.com/PreMiD/PreMiD/wiki/Installation).
 
+## Manual removal
+Delete the following files
+<details>
+  <summary>Windows</summary>
+  <li>Go to `C:\Users\USER\AppData\Local` and delete `premid`
+  <li>Go to `C:\Users\USER\AppData\Roaming` and delete `PreMiD`
+</details>
+<details>
+  <summary>Mac OS</summary>
+  <li>Go to `YOURDISK:/users/USER/~Library/Application Support` and delete `PreMiD`
+</details>
+
+---
+
 Ping a staff member on our [Discord server](https://discord.gg/WvfVZ8T) if none of these steps helped.<br>
 Or visit the wiki for more detailed steps: https://github.com/PreMiD/PreMiD/wiki
-
-# Application Installation Troubleshooting
-- restart your computer
-- reinstall the application
-- delete files in `/%appdata%/Roaming/PreMiD/` and /%appdata%/Local/premid/
 
 # I want to help :3
 Look over there > [Contributing](https://github.com/PreMiD/PreMiD/wiki/Contributing)
