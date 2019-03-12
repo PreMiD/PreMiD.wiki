@@ -1,4 +1,4 @@
-# Welcome to the official Wiki of PreMiD
+# **THIS IS OUR OLD WIKI. [CLICK HERE](https://wiki.premid.app) TO VISIT V2**
 
 - [About](https://github.com/PreMiD/PreMiD/wiki/About)
   - [What is RPC and how does it work?](https://github.com/PreMiD/PreMiD/wiki/About#what-is-rpc-and-how-does-it-work)
